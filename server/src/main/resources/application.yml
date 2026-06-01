@@ -1,0 +1,28 @@
+server:
+  port: 8080
+
+spring:
+  autoconfigure:
+    exclude:
+      - com.kk2004.common.autoconfigure.CommonBoot3AutoConfiguration
+      - com.kk2004.common.autoconfigure.RedissonLockAutoConfiguration
+  datasource:
+    url: jdbc:h2:file:./data/id-service;MODE=MySQL;DATABASE_TO_UPPER=false
+    username: sa
+    password:
+    driver-class-name: org.h2.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+
+id-service:
+  admin:
+    token: dev-admin-token
+  security:
+    secret-key: change-me-32-byte-local-dev-key!
+    timestamp-tolerance-millis: 300000

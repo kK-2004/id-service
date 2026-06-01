@@ -1,0 +1,43 @@
+# macOS
+.DS_Store
+
+# IDEs and editors
+.idea/
+.vscode/
+*.iml
+
+# Maven / Java build output
+target/
+**/target/
+
+# Logs
+*.log
+logs/
+
+# Local runtime data
+data/
+server/data/
+*.db
+*.mv.db
+*.trace.db
+
+# Node / pnpm
+node_modules/
+frontend/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Frontend local env files
+.env
+.env.*
+!.env.example
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Keep Vue build output committed under server/src/main/resources/static
+# so the Spring Boot jar can serve the admin page directly.

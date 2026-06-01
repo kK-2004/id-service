@@ -1,0 +1,148 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #f6f8fb;
+  color: #172033;
+}
+
+header {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 28px;
+  background: #fff;
+  border-bottom: 1px solid #e6eaf0;
+}
+
+h1 {
+  font-size: 20px;
+  margin: 0;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+section,
+aside {
+  background: #fff;
+  border: 1px solid #e6eaf0;
+  border-radius: 8px;
+  padding: 18px;
+}
+
+label {
+  display: block;
+  font-size: 13px;
+  color: #526071;
+  margin: 12px 0 6px;
+}
+
+input,
+textarea {
+  width: 100%;
+  border: 1px solid #ccd4df;
+  border-radius: 6px;
+  padding: 9px 10px;
+  font-size: 14px;
+}
+
+button {
+  border: 0;
+  border-radius: 6px;
+  background: #1463ff;
+  color: #fff;
+  padding: 9px 14px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+button.secondary {
+  background: #eef2f7;
+  color: #172033;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+th,
+td {
+  text-align: left;
+  border-bottom: 1px solid #edf0f4;
+  padding: 10px;
+  font-size: 14px;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.row input {
+  max-width: 220px;
+}
+
+.token {
+  width: 260px;
+}
+
+.list button {
+  width: 100%;
+  text-align: left;
+  margin-bottom: 8px;
+  background: #f2f5f9;
+  color: #172033;
+}
+
+.list button.active {
+  background: #dce8ff;
+  color: #0b4bd3;
+}
+
+.notice {
+  background: #fff9e6;
+  border: 1px solid #f0d37a;
+  color: #5f4812;
+  padding: 10px;
+  border-radius: 6px;
+  margin-top: 12px;
+  word-break: break-all;
+}
+
+.error {
+  color: #b42318;
+  margin-top: 10px;
+}
+
+@media (max-width: 820px) {
+  header {
+    height: auto;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+    padding: 18px;
+  }
+
+  main {
+    grid-template-columns: 1fr;
+  }
+
+  .row input,
+  .token {
+    max-width: none;
+    width: 100%;
+  }
+}
